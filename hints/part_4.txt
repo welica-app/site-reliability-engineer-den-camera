@@ -1,0 +1,5 @@
+Hint 1: For the practice day, choose a minute in which many people have come already, and a trouble that is longer than 20 seconds. For the picture, look for the mark in front of the resource in the plan.
+---
+Hint 2: Questions in one second are the open pages divided by the seconds between two questions. Which two settings change this sum or the number of answers? For the script, ask what Tara would want to know when she cannot open the file.
+---
+Hint 3: Try count_every_seconds with 180, and then a second counter machine. In check.py, use minutes() for the two clock times and take one from the other. Put try and except around the part that reads the file, and give back "cannot tell" with the reason.

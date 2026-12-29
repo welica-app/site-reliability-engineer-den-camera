@@ -1,0 +1,5 @@
+Hint 1: Two files have one row for each minute. Put the rows from 07:02 to 07:08 of both files side by side.
+---
+Hint 2: Look for the last minute in which all was well, and then for what the log says about the minute after it. Did the same thing happen on other days?
+---
+Hint 3: In machines.csv, go down each column and ask: is this at 100? One of the columns stays below 15 all morning. Then compare the answers of the counter at 07:03 and at 07:10 with the number of people who saw her.

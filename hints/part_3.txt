@@ -1,0 +1,5 @@
+Hint 1: Go back to your sentence about what kept the page dark. Which settings have to do with it?
+---
+Hint 2: There are two different questions here. How soon does a page ask again? And what does a person see while there is no count? Look for one setting for each.
+---
+Hint 3: Try ask_again_after_seconds with 10, then wait_doubles with true, then picture_waits_for_count with false. After each run ask what would happen if the counter stopped for a whole minute.

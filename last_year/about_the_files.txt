@@ -1,0 +1,29 @@
+The records of last year's morning
+==================================
+
+log.txt       What happened on that day and on the three days before it.
+              Carlos, who is named in it, watches the bear from a hut near the den.
+page_0703.png The page as one person saw it at 07:03.
+
+minutes.csv   One row for each minute.
+  minute            07:00 means from 07:00:00 to 07:00:59
+  new_people        people who opened the page in this minute
+  want_to_watch     people who had come so far, on average in this minute
+  see_her           how many of them saw the bear, on average in this minute
+
+machines.csv  One row for each minute. The first three numbers are percent.
+  picture_line      how full the line was that sends the pictures
+  places            how many of the 3,000 places on the page machines were taken.
+                    A question to the counter needs a place until it is over
+  counter           how busy the counter was. It says how many people are watching
+  counter_answers   how many answers the counter gave in this minute
+
+visits.txt    For part 2. Two visits, question by question.
+
+questions.csv For part 2. A sample: 1 of every 100 questions to the counter
+              in the minutes 07:03 and 07:08.
+  asked_at          when the page asked
+  page_opened_at    when this person had opened the page
+  try               1: the page asks this question for the first time.
+                    2 or more: it has asked before and got no answer.
+                    Group one is every row with 1. Group two is all other rows.

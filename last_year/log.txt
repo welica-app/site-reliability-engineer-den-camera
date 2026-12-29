@@ -1,0 +1,26 @@
+Log of the den camera, last year. Times are hours:minutes:seconds.
+
+Three days before
+  07:04:00  The counter stops for 20 seconds to tidy up its book.
+  07:04:20  The counter is back.
+  09:00:00  Tara: fine. The bear is asleep, and 34 people are watching.
+
+Two days before
+  07:04:00  The counter stops for 20 seconds to tidy up its book.
+  07:04:20  The counter is back.
+  09:00:00  Tara: fine. The bear is asleep, and 30 people are watching.
+
+The day before
+  07:04:00  The counter stops for 20 seconds to tidy up its book.
+  07:04:20  The counter is back.
+  09:00:00  Tara: fine. The bear is asleep, and 28 people are watching.
+
+The day
+  07:00:00  The bear lifts her head. Carlos tells a few friends, and they tell theirs.
+  07:04:00  The counter stops for 20 seconds to tidy up its book.
+  07:04:20  The counter is back.
+  07:12:10  Tara: the page is dark on my telephone too.
+  07:15:30  Carlos: the camera works. I can see her on the screen in my hut.
+  07:48:00  The bear walks out of the picture.
+  07:55:00  Most people have closed the page.
+  08:02:00  The page answers again.

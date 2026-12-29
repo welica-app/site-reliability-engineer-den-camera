@@ -1,0 +1,5 @@
+Hint 1: Look at the troubles in the list of the morning, and find the same minutes in the chart. What changed on the screens of the people?
+---
+Hint 2: For each trouble, name the setting that helped, or the one that was missing. The three lines at the end of the list show what other settings would have done.
+---
+Hint 3: Begin the review with what people saw. Then write one sentence for what held, one for what did not, and one for luck. If a target was missed, the next step is the setting you would change first. You can test it with python3 den.py replay morning. That run does not count.

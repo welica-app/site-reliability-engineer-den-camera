@@ -1,0 +1,5 @@
+Hint 1: In visit B, look at the time between one question and the next. Compare it with visit A.
+---
+Hint 2: For each question in visit B, hold two times against each other: when the page stopped waiting, and when the counter had the answer. Which came first?
+---
+Hint 3: Ask who sends the questions at 07:08. If they come from people who are there already, what happens when nobody new comes? One of the two what-if runs shows it.
